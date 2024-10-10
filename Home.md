@@ -3,8 +3,9 @@ Welcome to our Home page!
 # Table of Contents
 
 ## [Authentication](https://github.com/Eruruw/NameNotFound/wiki/Authentication)
+## [Cart Page](https://github.com/Eruruw/NameNotFound/wiki/Cart-Page)
 ## [Item Page](https://github.com/Eruruw/NameNotFound/wiki/Item-page)
 ## [Private Messaging](https://github.com/Eruruw/NameNotFound/wiki/Private-Messaging)
 ## [Profile Page](https://github.com/Eruruw/NameNotFound/wiki/Profile-page)
-## Cart
+
 
