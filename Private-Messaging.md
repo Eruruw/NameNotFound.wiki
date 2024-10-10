@@ -3,6 +3,10 @@
 ## Overview
 This is a simple two-user chat application. It facilitates communication with two users on the platform.
 
+![Screenshot (95)](https://github.com/user-attachments/assets/b6cbd5ba-1ea7-4a04-9319-75b30c236bdc)
+
+![Screenshot (96)](https://github.com/user-attachments/assets/01475392-6d5e-4f81-bc8f-8f71f2c052d1)
+
 ### 1. Real-Time Messaging
 - Users can send and receive messages, with the chat window updating in real-time.
 
