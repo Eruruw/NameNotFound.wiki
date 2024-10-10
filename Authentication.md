@@ -12,8 +12,18 @@ In order to connect to Firebase in ones React app, Firebase provides a boilerpla
 
 ![image](https://github.com/user-attachments/assets/69749bf2-f0d9-491e-aa31-8cf998ba52eb)
 
-## Log In and Sign Up Pages
+## Log In Page
 
-On the login page, there is also hyperlinks for signing up, or creating an account, and a link for if a user has forgotten their password. For the sign up page, one will be prompted for an email, password, and password confirmation. There are checks for valid email, password length, and matching passwords to mitigate incorrect user information. For the forgot password functionality, this utilizes Google Firebase to send an update password email to an email of choice to reset the users password. This is all updated and handled through Firebase.
+On the login page, there is also hyperlinks for signing up, or creating an account, and a link for if a user has forgotten their password. 
+
+## Sign Up Page
+
+For the sign up page, one will be prompted for an email, password, and password confirmation. There are checks for valid email, password length, and matching passwords to mitigate incorrect user information. 
+
+## Forgot Password
+
+For the forgot password functionality, this utilizes Google Firebase to send an update password email to an email of choice to reset the users password. This is all updated and handled through Firebase.
+
+## Authenticated Users
 
 Once a user has created an account, he/she will be redirected to the login page and will be authenticated.
