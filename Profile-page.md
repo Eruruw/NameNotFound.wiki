@@ -8,3 +8,39 @@ However, once we got moving to getting all of the moving parts into one build, t
 
 So, now the user is able to update their profile page, update their username, and update their preference of buying location and type of items they are looking for. 
 
+*Important code snippet for JavaScript*
+// Call loadImageAndText and loadDropdowns on page load to restore the data if available
+window.onload = function() {
+    loadImageAndText(); // Load the image and text
+    loadDropdowns(); // Load dropdown selections
+};
+
+*Important code snippet for React*
+// Function to load image and text from localStorage
+  const loadImageAndText = () => {
+    const savedImage = localStorage.getItem('item_uploadedImage');
+    const savedText = localStorage.getItem('item_savedText');
+
+    if (savedImage) {
+      setImageSrc(savedImage);
+    }
+
+    if (savedText) {
+      setName(savedText);
+    }
+  };
+
+  // Function to load dropdown selections from localStorage
+  const loadDropdowns = () => {
+    const savedDropdown1 = localStorage.getItem('item_dropdown1Selection');
+    const savedDropdown2 = localStorage.getItem('item_dropdown2Selection');
+
+    if (savedDropdown1) {
+      setLocation(savedDropdown1);
+    }
+
+    if (savedDropdown2) {
+      setCategory(savedDropdown2);
+    }
+  };
+
