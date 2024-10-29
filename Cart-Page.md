@@ -16,6 +16,8 @@ Once the user presses the proceed to checkout button on the cart page they will 
 
 ![payment](https://github.com/user-attachments/assets/0a164dbb-9027-4eaa-a9e9-60031aabaf73)
 
+Depending on which type of payment method a person chooses that information will be stored and have its own transaction id in the database.
+
 ### Card Payment Page
 
 The user right now will insert there name, card number, expiry date, and there cvv connected to the card. Once the user inputs there card info, there information for right now is stored in local storage, and each instance of card info stored is saved in the local storage. Once they submit the information, they will be taken to the thank you page, and then they can move back to the initial page.
