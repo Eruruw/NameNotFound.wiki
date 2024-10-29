@@ -56,3 +56,8 @@ For the location, Google API is hit to return the users live location for item r
 
 just like the items page, the profile page now incorporates firestore instead of local storage. This now allows each user unique experiences with their own profile picture  and their own name. Local storage did not allow for this functionality.
 
+`// Only allow each user to read/write their own profile data
+    match /profiles/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }`
+
