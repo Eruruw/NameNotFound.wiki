@@ -7,5 +7,6 @@ Welcome to our Home page!
 ## [Item Page](https://github.com/Eruruw/NameNotFound/wiki/Item-page)
 ## [Private Messaging](https://github.com/Eruruw/NameNotFound/wiki/Private-Messaging)
 ## [Profile Page](https://github.com/Eruruw/NameNotFound/wiki/Profile-page)
+## [AI Assistant](https://github.com/Eruruw/NameNotFound/wiki/AI-Assistant)
 
 
