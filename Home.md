@@ -9,5 +9,6 @@ Welcome to our Home page!
 ## [Profile Page](https://github.com/Eruruw/NameNotFound/wiki/Profile-page)
 ## [AI Assistant](https://github.com/Eruruw/NameNotFound/wiki/AI-Assistant)
 ## [Hosting](https://github.com/Eruruw/NameNotFound/wiki/Hosting)
+## [Swiping Page](https://github.com/Eruruw/NameNotFound/wiki/Swiping-page)
 
 
