@@ -1,5 +1,3 @@
-#Sprint One
-
 ## Overview
 
 ### Initial App page
