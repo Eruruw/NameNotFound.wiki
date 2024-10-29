@@ -9,7 +9,7 @@ use the dislike or like button to add items to your cart or ignore the item.
 
 # view seller profile and picture scroll
 
-this allows the user looking through the items to view who is selling the item. this utilizes firestores rules as well as routing to a specific sellerID.
+this allows the user looking through the items to view who is selling the item. this utilizes firestores rules as well as routing to a specific sellerID. there is also a way to scroll through multiple pictures of the item if the seller has given more than one picture.
 
 # undo
 
