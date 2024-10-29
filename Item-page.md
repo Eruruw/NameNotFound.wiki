@@ -1,3 +1,5 @@
+# 1. Local storage
+
 This page gives the user the access to add their item they want to sell as well as describe said item and save it. 
 
 This is also using HTML's local storage functionality so that way when the user logs back into their profile they will have their item and description saved from their last usage.
