@@ -1,3 +1,5 @@
+# Overview
+
 During the writing of the initial profile page there was things that needed to be discovered first. 
 
 The use of HTML's built in local storage was critical in the way I could save the users inputs.
@@ -43,4 +45,10 @@ window.onload = function() {
       setCategory(savedDropdown2);
     }
   };
+
+## User Information
+
+The user information page allows users to change their email, password, and display their current location.
+
+For the location, Google API is hit to return the users live location for item references. This feature allows for users to search for items based on their location and chosen item area.
 
