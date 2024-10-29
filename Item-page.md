@@ -49,4 +49,14 @@ window.onload = loadImageAndText;
   `};`
 
 
-****
+2. Firestore
+Firestore was implemented to the item page which now allows for users to have a unique experience and upload their own items. This differs from using local storage due to that having full control of every users item.
+` // Allow any authenticated user to read items, but only allow the item owner to write
+    match /items/{itemId} {
+  		allow read: if request.auth != null;
+  		allow write: if request.auth != null && request.auth.uid == request.resource.data.userId; // Only the owner can write
+		}
+		// Allow authenticated user to read and write their own items
+		match /items/{userId} {
+  		allow read, write: if request.auth != null && request.auth.uid == userId;
+  	}`
