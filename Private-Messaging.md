@@ -41,6 +41,7 @@ Messages are parsed from the input box and uploaded to Firestore using the user'
 Messages are pulled from Firestore and are determined as either "received" messages or "sent" messages depending on the current userID.
 
 ```javascript
+  useEffect(() => {
     if (!selectedContact || !userId) return;
 
     const chatId = [userId, selectedContact.id].sort().join('_');
