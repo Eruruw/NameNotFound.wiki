@@ -1,19 +1,16 @@
 # Overview
 This is a simple two-user chat application. It facilitates communication with two users on the platform.
 
-![Screenshot (95)](https://github.com/user-attachments/assets/b6cbd5ba-1ea7-4a04-9319-75b30c236bdc)
-
-![Screenshot (96)](https://github.com/user-attachments/assets/01475392-6d5e-4f81-bc8f-8f71f2c052d1)
+![Screenshot (97)](https://github.com/user-attachments/assets/b421f633-b298-4209-8867-f33b618940b4)
 
 ## 1. Real-Time Messaging
 - Users can send and receive messages, with the chat window updating in real-time.
 
 ## 2. Chat Log Preservation
 - The chat log is preserved between usage, so the window can be refreshed or closed without losing message history.
-- The chat history is limited to the last 200 messages.
 
-## 3. Input Restriction
-- Messages are restricted to a maximum length of 200 characters to prevent overly long messages.
+## 3. Multiple Contacts
+- Users can add and remove contacts by email, with each chat being tied between the two users.
 
 # Script
 
@@ -21,57 +18,41 @@ Current implementation is done through a web browser's localStorage values. This
 
 ## 1. Saving Messages
 
-Messages are parsed from the input box and checked for length before saving to localStorage.
+Messages are parsed from the input box and uploaded to Firestore using the user's ID.
 
 ```javascript
-    function saveMessage(message) {
-        const messages = JSON.parse(localStorage.getItem('chatMessages')) || [];
-        messages.push(message);
+  const handleSendMessage = async () => {
+    if (message.trim() === '' || !selectedContact) return;
 
-        if (messages.length > 200) {
-            messages.shift();
-        }
+    const chatId = [userId, selectedContact.id].sort().join('_');
+    const newMessage = {
+      text: message,
+      sender: userId,
+      timestamp: new Date(),
+    };
 
-        localStorage.setItem('chatMessages', JSON.stringify(messages));
-    }
+    await firestore.collection('chats').doc(chatId).collection('messages').add(newMessage);
+    setMessage('');
+  };
 ```
 
 ## 2. Loading Messages
 
-Messages are pulled from localStorage and are determined as either "received" messages or "sent" messages depending on the current userID.
+Messages are pulled from Firestore and are determined as either "received" messages or "sent" messages depending on the current userID.
 
 ```javascript
-	function loadMessages() {
-		chatWindow.innerHTML = '';
-		try {
-			const messages = JSON.parse(localStorage.getItem('chatMessages')) || [];
+    if (!selectedContact || !userId) return;
 
-			const fragment = document.createDocumentFragment();
+    const chatId = [userId, selectedContact.id].sort().join('_');
+    const messagesRef = firestore
+      .collection('chats')
+      .doc(chatId)
+      .collection('messages')
+      .orderBy('timestamp', 'asc');
 
-			messages.forEach(message => {
-				const newMessage = document.createElement('div');
-				newMessage.classList.add('message', message.sender === userId ? 'received' : 'sent');
-				newMessage.textContent = message.text;
-				fragment.appendChild(newMessage);
-			});
+    const unsubscribe = messagesRef.onSnapshot(snapshot => {
+      const loadedMessages = snapshot.docs.map(doc => doc.data());
+      setMessages(loadedMessages);
+    });
 
-			chatWindow.appendChild(fragment);
-			chatWindow.scrollTop = chatWindow.scrollHeight;
-		} catch (error) {
-			console.error('Failed to load messages:', error);
-		}
-	}
-```
-
-## 3. Displaying Messages
-
-Messages are displayed at the top of the chat window, with the message being either "received" or "sent" determining the location.
-
-```javascript
-    function displayMessage(message) {
-        const newMessage = document.createElement('div');
-        newMessage.classList.add('message', message.sender === userId ? 'received' : 'sent');
-        newMessage.textContent = message.text;
-        chatWindow.appendChild(newMessage);
-    }
 ```
