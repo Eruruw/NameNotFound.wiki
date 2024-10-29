@@ -52,3 +52,7 @@ The user information page allows users to change their email, password, and disp
 
 For the location, Google API is hit to return the users live location for item references. This feature allows for users to search for items based on their location and chosen item area.
 
+## Firestore
+
+just like the items page, the profile page now incorporates firestore instead of local storage. This now allows each user unique experiences with their own profile picture  and their own name. Local storage did not allow for this functionality.
+
