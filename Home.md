@@ -8,5 +8,6 @@ Welcome to our Home page!
 ## [Private Messaging](https://github.com/Eruruw/NameNotFound/wiki/Private-Messaging)
 ## [Profile Page](https://github.com/Eruruw/NameNotFound/wiki/Profile-page)
 ## [AI Assistant](https://github.com/Eruruw/NameNotFound/wiki/AI-Assistant)
+## [Hosting](https://github.com/Eruruw/NameNotFound/wiki/Hosting)
 
 
