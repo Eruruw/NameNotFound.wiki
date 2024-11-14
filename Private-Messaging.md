@@ -63,7 +63,7 @@ Messages are pulled from Firestore and are determined as either "received" messa
 The other user's profile picture and display name are pulled from a separate collection in the database, with different methods for if the entered prompt is an email address or not.
 
 ```javascript
-		if (!contactRef.empty) {
+	if (!contactRef.empty) {
           const contactData = contactRef.docs[0].data();
           const contactId = contactRef.docs[0].id;
 		
