@@ -38,6 +38,26 @@ this button allows the user to go back in case they maybe swiped too fast and wa
     setLastAction(null);
   };`
 
+## Updated Visuals and Animations
+The new addition here is swiping animations and new layout. These were implemented to make the main attraction more user focused with fun gimmicks in mind.
+# Code for swiping animation
+ const swipeVariants = {
+    enter: (direction) => ({
+      x: direction === 'right' ? 1000 : -1000,
+      opacity: 0
+    }),
+    center: {
+      x: 0,
+      opacity: 1
+    },
+    exit: (direction) => ({
+      x: direction === 'left' ? -1000 : 1000,
+      opacity: 0
+    })
+  };
+
+# Picture of Visual Update
+![image](https://github.com/user-attachments/assets/9e597ffd-75ea-4f0f-95ff-eef41b0133ae)
 
 
 
