@@ -2,9 +2,16 @@
 
 ### Cart
 
-This cart implementation features are the items are displayed in a column to resemble a mobile app view of the items, a remove all button, and a way to delete a single item. In the cart there is a description of each of the items that the seller put, and there are the item prices as well. On this page there is a payment button to be able to purchase all of the items. A user would be taken to a new page to determine how they would want to pay.
+This cart implementation features are the items are displayed in a column to resemble a mobile app view of the items, a remove all button, and a way to delete a single item. In the cart there is an image, description of each of the items that the seller put, and there are the item prices as well. On this page there is a payment button to be able to purchase all of the items. On this page there is a button that can be pressed to allow the user to see all of there previous transactions. A user would be taken to a new page to determine how they would want to pay.
 
 ![sprint3Cart](https://github.com/user-attachments/assets/cc868622-58d9-464d-a668-fcdb99e89cef)
+
+On this page there is a button that can be pressed to make 
+
+### Transaction Page
+This is the transaction page. What it is is a page that the user can see a list of all the transactions that they have made before through the app. Our database, grabs the asscoiated information that the user may need like the transaction id number, and the item with it's associated price.
+
+![sprint3Transaction](https://github.com/user-attachments/assets/b3a8f299-8bc2-4406-ae32-b2c83651eec4)
 
 ### Payment Option Page
 
