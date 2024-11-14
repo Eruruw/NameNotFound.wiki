@@ -60,4 +60,6 @@ The new addition here is swiping animations and new layout. These were implement
 ![image](https://github.com/user-attachments/assets/9e597ffd-75ea-4f0f-95ff-eef41b0133ae)
 
 
+## Filtering
 
+Using firebases firestore and the already coded sellerID, we can gather a new ItemID to make unique identifiers during the item posting process. This allows us to filter the displayed items by their given categories during the item posting process.
