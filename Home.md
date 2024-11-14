@@ -11,5 +11,6 @@ Welcome to our Home page!
 ## [Hosting](https://github.com/Eruruw/NameNotFound/wiki/Hosting)
 ## [Swiping Page](https://github.com/Eruruw/NameNotFound/wiki/Swiping-page)
 ## [Recommended Page](https://github.com/Eruruw/NameNotFound/wiki/Recommended-Page)
+## [Swiping Page](https://github.com/Eruruw/NameNotFound/wiki/Swiping-page)
 
 
