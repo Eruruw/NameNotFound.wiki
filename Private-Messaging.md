@@ -57,3 +57,57 @@ Messages are pulled from Firestore and are determined as either "received" messa
     });
 
 ```
+
+## Loading Profile Picture and Display Name
+
+The other user's profile picture and display name are pulled from a separate collection in the database, with different methods for if the entered prompt is an email address or not.
+
+```javascript
+		if (!contactRef.empty) {
+          const contactData = contactRef.docs[0].data();
+          const contactId = contactRef.docs[0].id;
+		
+		  const userRef = await firestore
+		    .collection('profiles')
+		    .doc(contactId)
+		    .get();
+
+		  const userData = userRef.data();
+		  
+		  await firestore
+            .collection('users')
+            .doc(userId)
+            .collection('contacts')
+            .doc(contactId)
+            .set({
+              image: userData.image || 'https://via.placeholder.com/50',
+              email: userData.name || contactData.email,
+            });
+
+          await firestore
+            .collection('users')
+            .doc(contactId)
+            .collection('contacts')
+            .doc(userId)
+            .set({
+              image: currentUser.photoURL || 'https://via.placeholder.com/50',
+              email: currentUser.email,
+            });
+
+          setNewContact('');
+          setShowAddContact(false);
+		}
+```
+
+## Input Parsing
+
+Determines if the user's input is an email or display name, then determines which collection to reference when creating a contact.
+
+```javascript
+try {
+	  const contactQuery = isEmail
+        ? firestore.collection('users').where('email', '==', newContact).limit(1)
+        : firestore.collection('profiles').where('name', '==', newContact).limit(1);
+	  
+	  const contactRef = await contactQuery.get();
+```
