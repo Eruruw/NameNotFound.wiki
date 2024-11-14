@@ -61,3 +61,8 @@ just like the items page, the profile page now incorporates firestore instead of
       allow read, write: if request.auth != null && request.auth.uid == userId;
     }`
 
+## New Layout
+
+New layout has been added to more resemble the apps like Tindr. This is mainly for the use of viewer appeal.
+![image](https://github.com/user-attachments/assets/e37b2ac0-2c6b-404d-939c-a1a4fea9e8ed)
+
