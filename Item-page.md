@@ -64,3 +64,8 @@ Firestore was implemented to the item page which now allows for users to have a 
 		match /items/{userId} {
   		allow read, write: if request.auth != null && request.auth.uid == userId;
   	}`
+
+## Visual Overhaul
+
+The item page now has an updated look as well as a new identifier. ItemID is being set when the user gives their item the drop down description. This is used in the swiping page to help filter items
+![image](https://github.com/user-attachments/assets/9a988ab8-d2a7-4eb7-9bfd-a73effb7759e)
